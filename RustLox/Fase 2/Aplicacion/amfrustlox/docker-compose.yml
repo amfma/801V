@@ -1,0 +1,23 @@
+# Uso (desde esta carpeta):
+#   docker compose run --rm ejemplo                 ejecuta examples/sieve_145.lox
+#   docker compose run --rm repl                    abre el REPL interactivo
+#   docker compose run --rm pruebas                 compila y ejecuta la batería de pruebas
+# El intérprete no lee variables de entorno, por lo que no se define ninguna.
+services:
+  ejemplo:
+    image: amfrustlox
+    build: .
+    command: ["/ejemplos/sieve_145.lox"]
+
+  repl:
+    image: amfrustlox
+    build: .
+    stdin_open: true
+    tty: true
+    profiles: ["repl"]
+
+  pruebas:
+    build:
+      context: .
+      target: test
+    profiles: ["pruebas"]
