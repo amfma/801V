@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["THIS"],"enum":["CallableType"],"fn":["execute"],"struct":["Class","Function","Instance","Method","Native"],"trait":["Callable"],"type":["BoxedFunction"]};

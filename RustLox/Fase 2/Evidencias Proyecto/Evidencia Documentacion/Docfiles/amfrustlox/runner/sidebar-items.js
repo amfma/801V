@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["STACK_SIZE"],"enum":["RunError"],"fn":["repl","run_captured","run_captured_streams","run_captured_streams_here","run_file","run_source","use_main_malloc_arena","with_big_stack"],"struct":["Captured"]};

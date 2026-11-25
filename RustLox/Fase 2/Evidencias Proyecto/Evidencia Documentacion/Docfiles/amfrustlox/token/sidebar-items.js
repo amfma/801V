@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["Literal","TokenType"],"fn":["next_token_id"],"static":["NEXT_TOKEN_ID"],"struct":["Scanner","Token","TokenIndex"]};

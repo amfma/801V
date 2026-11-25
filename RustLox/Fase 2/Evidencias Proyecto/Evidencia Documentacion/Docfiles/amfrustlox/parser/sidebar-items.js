@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAX_ARITY"],"enum":["Expr","Operator","Stmt"],"struct":["Column","Line","Parser"]};

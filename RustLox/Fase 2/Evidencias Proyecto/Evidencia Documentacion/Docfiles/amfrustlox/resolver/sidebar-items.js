@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["ClassType","FunctionType","State"],"struct":["Resolver"]};
